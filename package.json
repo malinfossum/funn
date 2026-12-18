@@ -15,14 +15,14 @@
 	},
 	"repository": {
 		"type": "git",
-		"url": "git+https://github.com/funn-team/funn.git"
+		"url": "git+https://github.com/malinfossum/funn.git"
 	},
 	"keywords": [],
 	"type": "module",
 	"bugs": {
-		"url": "https://github.com/funn-team/funn/issues"
+		"url": "https://github.com/malinfossum/funn/issues"
 	},
-	"homepage": "https://github.com/funn-team/funn#readme",
+	"homepage": "https://github.com/malinfossum/funn#readme",
 	"dependencies": {
 		"cors": "^2.8.6",
 		"dotenv": "^17.4.2",

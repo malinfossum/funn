@@ -4,7 +4,7 @@
 
 A small marketplace app: post an item for sale, browse the listings, and open one for details.
 
-Built by [funn-team](https://github.com/funn-team), five developers-in-training on GET Prepared.
+Built by five developers-in-training on GET Prepared.
 
 ## Features
 
@@ -77,7 +77,7 @@ This is the third thing worth knowing before you add a handler: **a handler that
 
 <img src="docs/brand/funn-org-avatar.png" alt="" width="72" align="left" hspace="16" vspace="4">
 
-The repository belongs to the [funn-team](https://github.com/funn-team) organization. Every member is an owner with equal access and an equal say.
+Five of us built Funn together, and every member had equal access and an equal say.
 
 <br clear="left">
 
